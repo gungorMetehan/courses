@@ -58,3 +58,13 @@ LLM'leri kullanmanın üç farklı yolu vardır:
 | **S — Steps (Adımlar)** | Hangi sırayla ilerlesin? | Önce belirsiz ifadeleri belirle, ardından her biri için düzeltme öner. |
 | **E — End Goal (Hedef)** | Sonunda ne elde etmek istiyorum? | Maddenin öğrencinin ilk okuyuşta anlayabileceği son hâlini yaz. |
 | **N — Narrowing (Sınırlar)** | Hangi koşullara uysun? | Ölçülen kazanımı koru ve 8. sınıf düzeyine uygun bir dil kullan. |
+
+**AI Project Roadmaps: Managing Uncertainty Through Strategic Planning** bölümünde tipik bir YZ Yol Haritası'nın aşamaları vardı:
+**5 phases of a Typical AI Roadmap**
+
+0. **Business Case approval**
+1. **Plan:** Timeline, Resourcing, Vendor/partner selection, KPIs
+2. **Research:** R&D, Data Curation, Feasibility, Prototype / Pilot
+3. **Build:** Model, product, data ingestion, integration
+4. **Deploy:** Change Management, Adoption, Training
+5. **Measure:** KPIs, Monitor, Improve
