@@ -19,7 +19,7 @@
 
 
 # Notlar
-Eğitimi, TUSAŞ'ın Udemy Business hesabı ile aldım, 22 Kasım 2026 tarihinde videoları izlemeye başladım.
+Eğitimi, TUSAŞ'ın Udemy Business hesabı ile aldım, 22 Kasım 2026 tarihinde videoları izlemeye başladım. 4 Aralık 2026'da üç bölümden oluşan bu eğitimi tamamladım.
 Eğitmen, **ChatGPT**'nin **Operator**'ünü AI agent'ların ilk örneği olarak nitelendirdi. İkinci videoda, bu alandaki 6 eğitiminden bahsetti. Bunların ilk üçü sıralı iken, son üçü farklı patikalara hitap ediyor:
 
 1) AI Builder,
