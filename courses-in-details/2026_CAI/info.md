@@ -6,6 +6,19 @@
   + 4\. Frontier vs Open-Source Models & How Choose [Video, 19 min]
   + 5\. Commercial Applications of Gen AI: Strategic Implementation for Executives [Video, 7 min]
   + 6\. Gen AI Strategy Framework: Business Benefits, Risks, and Implementation Planning [Video, 15 min]
+* Section 2: Become an AI Decision Maker
+  + 7\. AI Strategy for Executives: Adoption, Implementation, and Business Impact [Video, 20 min]
+  + 8\. RAG and Fine-Tuning: Adding Domain Expertise to AI Solutions [Video, 16 min]
+  + 9\. AI Agents vs Workflows: Understanding Autonomous Systems [Video, 21 min]
+  + 10\. AI Decision-Making: Cross-Functional Approach to Technical Choices [Video, 9 min]
+  + 11\. Leading AI Decisions: Framework for Executive Decision-Making [Video, 8 min]
+* Section 3: Become an AI Leader
+  + 12\. AI Project Ideation: Finding Value in Predictive, Generative & Agentic Solutions [Video, 21 min]
+  + 13\. Building AI Teams: Organizational Structure and Critical Skills for Success [Video, 20 min]
+  + 14\. AI Project Roadmaps: Managing Uncertainty Through Strategic Planning [Video, 14 min]
+  + 15\. AI Leadership: Fostering Adoption and Overcoming Implementation Barriers [Video, 11 min]
+  + 16\. Delivering AI ROI: Comprehensive Roadmap Framework for Project Success [Video, 10 min]
+  + 17\. Bonus Lecture - Your Exclusive Links [Text, 3 min]
 
 
 # Bilgi
