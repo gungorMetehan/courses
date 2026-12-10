@@ -4,7 +4,7 @@
 # Bilgi
 **Eğitim Dili:** İngilizce
 
-**Eğitim Adı:** The Product Management for AI & Data Science Course
+**Eğitim Adı:** Product Management for AI & Data Science
 
 **Eğitmen:** Danielle Thé
 
@@ -15,3 +15,5 @@
 Eğitimi, TUSAŞ'ın Udemy Business hesabı ile aldım, 5 Aralık 2026 tarihinde videoları izlemeye başladım.
 Eğitmen, YZ projeleri için product management yapmanın zorluğundan ve bu konuda çözümler bulunması gerektiğinden bahsetti. Ardından veri bilimi takımının sadece teknik ve izole bir takım olarak bırakılmaması gerektiğinden bahsetti.
 Bu noktada bir rapordan bahsetti: VentureBeat'in araştırmasında veri bilimi projelerinin yalnızca %13'ü gerçekten ürüne dönüştürülebiliyor imiş.
+
+Eğitmen insanın görsel, işitsel ve kinestetik öğrenmesini örneklendirip ardından makinelerin de üç farklı şekilde öğrenebildiğinden bahsetti: supervised, unsupervised ve reinforcement learning.
