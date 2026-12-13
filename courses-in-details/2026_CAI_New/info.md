@@ -17,3 +17,6 @@ Eğitmen, YZ projeleri için product management yapmanın zorluğundan ve bu kon
 Bu noktada bir rapordan bahsetti: VentureBeat'in araştırmasında veri bilimi projelerinin yalnızca %13'ü gerçekten ürüne dönüştürülebiliyor imiş.
 
 Eğitmen insanın görsel, işitsel ve kinestetik öğrenmesini örneklendirip ardından makinelerin de üç farklı şekilde öğrenebildiğinden bahsetti: supervised, unsupervised ve reinforcement learning. Bu üç öğrenme yönteminden hangisini seçeceğiniz için ise iki bilgiye ihtiyaç var: (1) what your ultimate goal is, (2) what type of data you have.
+
+Eğitmen, **Building a Hypothesis** bölümünde bir hipotez kurmanın güçlüğünden bahsetti ve bunun spesifik olması gerektiğini söyledi. Burada örnek olarak şunu verdi: Örneğin bir sosyal medya platformunuz var.
+Düşünceniz ise kişiler takip etmek için diğer kişileri aradıklarında kendilerine uygun bir recommendation system tasarlanırsa daha çok kişiyi eklerler, böylelikle de daha fazla süre boyunca platformda zaman harcarlar. Bu da gerçekleştiğinde şirketiniz daha fazla reklam geliri elde eder. Bu mantıklı görünüyor. Bunun için bir makine öğrenmesi sistemi çalışılabilir. Ancak kişilerin öneri sistemini beğenmesi ve daha çok uygun kişiyi eklemesi durumunda, platformda daha fazla zaman geçirmemeleri de mümkün. Bu durumda hipotezlerinizi doğru seçmemiş olabilirsiniz.
