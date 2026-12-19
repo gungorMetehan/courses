@@ -22,3 +22,10 @@ Eğitmen insanın görsel, işitsel ve kinestetik öğrenmesini örneklendirip a
 
 Eğitmen, **Building a Hypothesis** bölümünde bir hipotez kurmanın güçlüğünden bahsetti ve bunun spesifik olması gerektiğini söyledi. Burada örnek olarak şunu verdi: Örneğin bir sosyal medya platformunuz var.
 Düşünceniz ise kişiler takip etmek için diğer kişileri aradıklarında kendilerine uygun bir recommendation system tasarlanırsa daha çok kişiyi eklerler, böylelikle de daha fazla süre boyunca platformda zaman harcarlar. Bu da gerçekleştiğinde şirketiniz daha fazla reklam geliri elde eder. Bu mantıklı görünüyor. Bunun için bir makine öğrenmesi sistemi çalışılabilir. Ancak kişilerin öneri sistemini beğenmesi ve daha çok uygun kişiyi eklemesi durumunda, platformda daha fazla zaman geçirmemeleri de mümkün. Bu durumda hipotezlerinizi doğru seçmemiş olabilirsiniz.
+
+**Data Growth Strategy** bölümünde eğitmen Veri Toplama Yolları'nı basitten zora şu şekilde sıralamıştı:
+1. Open Data
+2. Company Data
+3. Crowdsourcing Labeled Data
+4. New Feature Data
+5. Acquisition or Purchased Data
