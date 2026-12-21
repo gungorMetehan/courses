@@ -29,3 +29,5 @@ Düşünceniz ise kişiler takip etmek için diğer kişileri aradıklarında ke
 3. Crowdsourcing Labeled Data
 4. New Feature Data
 5. Acquisition or Purchased Data
+
+**Agile & Data Kanban** bölümünde eğitmen bir Kanban Panosu'nun standart üç bölmeden oluştuğunu söyledi: Backlog, In Progress ve Done. AI ve data alanındaki bir product manager ise AI Kanban Panosu'nu kullanabilir. Bu ise şu bölmelerden oluşabilir: Data Backlog, Processing, Modeling, Training, Testing ve Done.
