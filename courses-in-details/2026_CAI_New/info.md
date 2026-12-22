@@ -31,3 +31,32 @@ Düşünceniz ise kişiler takip etmek için diğer kişileri aradıklarında ke
 5. Acquisition or Purchased Data
 
 **Agile & Data Kanban** bölümünde eğitmen bir Kanban Panosu'nun standart üç bölmeden oluştuğunu söyledi: Backlog, In Progress ve Done. AI ve data alanındaki bir product manager ise AI Kanban Panosu'nu kullanabilir. Bu ise şu bölmelerden oluşabilir: Data Backlog, Processing, Modeling, Training, Testing ve Done.
+
+**Who Should Build Your Model** başlığı altında bir projede YZ çözümü kullanılacaksa geliştirilmeli mi, satın mı alınmalı... Bu noktalarda hangi faktörlere bakılmalı konusu tartışılıyor. Eğitmenin önerisi şudur:
+# AI Strategy Decision Tree
+
+```mermaid
+graph TD
+    A{"Is this problem core to the business?"}
+    B{"Can you get the data needed?"}
+    C{"Do you have an experienced ML team?"}
+
+    A -->|No| D["Enterprise AI"]
+    A -->|Yes| B
+
+    B -->|No| D
+    B -->|Yes| C
+
+    C -->|No| D
+    C -->|No| E["MLaaS"]
+    C -->|Yes| E
+    C -->|Yes| F["In House"]
+```
+
+## AI Implementation Approaches
+
+| Approach | Description |
+|---|---|
+| **Enterprise AI** | Using existing enterprise-level AI solutions. |
+| **MLaaS** | Machine Learning as a Service: leveraging external machine learning platforms and services. |
+| **In-House AI** | Developing and maintaining AI solutions internally. |
