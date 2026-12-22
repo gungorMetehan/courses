@@ -36,21 +36,27 @@ Düşünceniz ise kişiler takip etmek için diğer kişileri aradıklarında ke
 # AI Strategy Decision Tree
 
 ```mermaid
-graph TD
-    A{"Is this problem core to the business?"}
-    B{"Can you get the data needed?"}
-    C{"Do you have an experienced ML team?"}
+flowchart TD
+    A{Is this problem<br/>core to the business?}
+    B{Can you get<br/>the data needed?}
+    C{Do you have an<br/>experienced ML team?}
 
-    A -->|No| D["Enterprise AI"]
+    A -->|No| D[Enterprise AI]
     A -->|Yes| B
 
     B -->|No| D
     B -->|Yes| C
 
     C -->|No| D
-    C -->|No| E["MLaaS"]
+    C -->|No| E[MLaaS]
     C -->|Yes| E
-    C -->|Yes| F["In House"]
+    C -->|Yes| F[In-House AI]
+
+    classDef decision fill:#117D8D,color:#FFFFFF,stroke:#0D6573,stroke-width:2px
+    classDef outcome fill:#164E63,color:#FFFFFF,stroke:#164E63,stroke-width:2px
+
+    class A,B,C decision
+    class D,E,F outcome
 ```
 
 ## AI Implementation Approaches
