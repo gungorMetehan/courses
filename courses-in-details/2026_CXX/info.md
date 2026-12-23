@@ -184,3 +184,6 @@ Başarılı bir yalın dönüşüm süreci için şu 4 element gereklidir: Rol m
 
 ## 4. Dalga (Sürdürülebilirlik) Eğitimleri (24 Kasım 2026) - 1. Gün
 Eğitimin bu kısmının ilk günü **Sinan Akay** tarafından verildi.
+
+## 4. Dalga (Sürdürülebilirlik) Eğitimleri (25 Kasım 2026) - 2. Gün
+24 Kasım'da 25 Kasım'daki etkinlikler için acilen şirkete çağırıldığım için eğitimin bu son gününe katılım gösteremedim. Eğitimin bu günü **Aybars Gülensoy** tarafından verilmiş. Eğitimin notlarını aldım.
