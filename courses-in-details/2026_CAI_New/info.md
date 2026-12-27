@@ -66,3 +66,19 @@ flowchart TD
 | **Enterprise AI** | Using existing enterprise-level AI solutions. |
 | **MLaaS** | Machine Learning as a Service: leveraging external machine learning platforms and services. |
 | **In-House AI** | Developing and maintaining AI solutions internally. |
+
+Eğitmen Model Deployment Methods bölümünde şu yöntemlere yer vermişti:
+
+1. **Ad-hoc Predictions via SQL (İhtiyaç Anında Tahmin):**
+   İhtiyaç duyulduğunda SQL sorgusu çalıştırılarak modelden tahmin alınır.
+   - Örnek: Bir banka analistinin belirli müşterilerin kredi riskini sorgulaması.
+
+2. **Batch Predictions (Toplu Tahmin):**
+   Model, çok sayıda veri üzerinde toplu olarak, genellikle belirli zaman aralıklarında tahmin üretir.
+   - Örnek: Bir bankanın her gece tüm müşterilerinin kredi riskini hesaplaması.
+
+3. **Real-time Predictions (Gerçek Zamanlı Tahmin):**
+   Model, yeni veri geldiğinde düşük gecikmeyle anlık tahmin üretir.
+   - Örnek: Sürücüsüz arabaların sensör verilerini anlık işleyerek yayaları ve engelleri tespit etmesi.
+
+**Temel fark:** Ad-hoc ihtiyaç anında, batch toplu olarak, real-time ise anlık tahmin üretir.
