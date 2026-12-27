@@ -82,3 +82,44 @@ Eğitmen Model Deployment Methods bölümünde şu yöntemlere yer vermişti:
    - Örnek: Sürücüsüz arabaların sensör verilerini anlık işleyerek yayaları ve engelleri tespit etmesi.
 
 **Temel fark:** Ad-hoc ihtiyaç anında, batch toplu olarak, real-time ise anlık tahmin üretir.
+
+# User Feedback Loop (Kullanıcı Geri Bildirim Döngüsü)
+
+**User Feedback Loop (Kullanıcı Geri Bildirim Döngüsü)**, kullanıcıların sistemle etkileşimlerinden elde edilen bilgilerin sistemin performansını iyileştirmek ve geliştirmek amacıyla kullanılmasıdır.
+
+Bu mekanizma sayesinde yapay zekâ sistemleri, kullanıcıların davranışlarından ve geri bildirimlerinden yararlanarak hatalarını belirleyebilir ve zaman içinde daha başarılı sonuçlar üretebilir.
+
+## User Feedback Loop Nasıl Çalışır?
+
+Amazon Alexa üzerinden temsili bir örnek:
+
+- **Kullanıcı:** Alexa, salondaki ışıkları söndür.
+- **Alexa:** Üzgünüm, isteğinizi anlayamadım.
+- **Kullanıcı:** Alexa, salonun lambalarını kapat.
+- **Alexa:** Tamam, salondaki lambaları kapattım.
+
+### Sistemin Çıkarımı
+
+İlk komut başarısız, ikinci komut başarılıdır. İki ifade aynı kullanıcı niyetini temsil ediyor olabilir.
+
+Binlerce farklı kullanıcı benzer davranışlar sergilediğinde yapay zekâ, bu örüntüleri tespit ederek elde edilen bilgileri sistemin geliştirilmesinde kullanabilir.
+
+## Kullanıcı Geri Bildirimlerinin İki Türü
+
+| Explicit Feedback (Açık Geri Bildirim) | Implicit Feedback (Örtük Geri Bildirim) |
+| --- | --- |
+| Kullanıcı bilinçli ve doğrudan geri bildirim verir. | Kullanıcının davranışlarından dolaylı olarak geri bildirim elde edilir. |
+| Yanıtı beğenme veya beğenmeme | Komutu tekrar etme |
+| Yıldızla değerlendirme | Komutu farklı biçimde ifade etme |
+| Hata bildirme | Asistanın sözünü kesme |
+| Yanıtın yanlış olduğunu belirtme | Başarısız bir işlemi yeniden deneme |
+
+## Amazon Alexa'da User Feedback Loop
+
+Amazon Alexa, hem açık (explicit) hem de örtük (implicit) geri bildirim mekanizmalarından yararlanmaktadır.
+
+Özellikle kullanıcıların bir komutu tekrar etmesi, farklı biçimde ifade etmesi veya Alexa'nın sözünü kesmesi, sistemin önceki etkileşimde başarısız olmuş olabileceğine ilişkin örtük geri bildirim sinyalleri olarak değerlendirilmektedir.
+
+Bu sinyaller analiz edilerek doğal dil anlama modellerinin geliştirilmesinde ve sistem hatalarının düzeltilmesinde kullanılabilmektedir. Bazı düzeltmeler, yeni bir yazılım güncellemesi beklenmeden otomatik olarak gerçekleştirilebilmektedir.
+
+**Önemli not:** Kullanıcının bir komutu tekrar etmesi, tek başına sistemin hata yaptığının kesin kanıtı değildir. Bu nedenle geri bildirim sinyallerinin analiz edilmesi ve değerlendirilmesi gerekir.
