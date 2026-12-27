@@ -123,3 +123,24 @@ Amazon Alexa, hem açık (explicit) hem de örtük (implicit) geri bildirim meka
 Bu sinyaller analiz edilerek doğal dil anlama modellerinin geliştirilmesinde ve sistem hatalarının düzeltilmesinde kullanılabilmektedir. Bazı düzeltmeler, yeni bir yazılım güncellemesi beklenmeden otomatik olarak gerçekleştirilebilmektedir.
 
 **Önemli not:** Kullanıcının bir komutu tekrar etmesi, tek başına sistemin hata yaptığının kesin kanıtı değildir. Bu nedenle geri bildirim sinyallerinin analiz edilmesi ve değerlendirilmesi gerekir.
+
+**AI Hierarchy of Needs**
+Yapay zekâ ihtiyaçlar hiyerarşisi, başarılı bir yapay zekâ sisteminin geliştirilmesi için gerekli aşamaları göstermektedir. Piramidin her katmanı, kendisinden önceki katmanların üzerine inşa edilir.
+
+                         /\
+                        /  \
+                       / AI \
+                      /______\
+                     /        \
+                    /   Data   \
+                   /   Science  \
+                  /______________\
+                 /                \
+                /  Data Analytics  \
+               /____________________\
+              /                      \
+             /  Data Infrastructure   \
+            /__________________________\
+           /                            \
+          /       Data Collection        \
+         /________________________________\
