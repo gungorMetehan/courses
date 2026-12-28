@@ -144,3 +144,53 @@ Yapay zekâ ihtiyaçlar hiyerarşisi, başarılı bir yapay zekâ sisteminin gel
            /                            \
           /       Data Collection        \
          /________________________________\
+
+**Compelling Presentations with Storytelling** bölümünde şunlar anlatılıyordu:
+## AI & Data Product Management: Storytelling Framework
+
+AI ve veri ürünlerinin sunumunda storytelling (hikâyeleştirme), teknik bilgilerin kullanıcı odaklı, anlaşılır, etkileyici ve eyleme dönüştürülebilir bir anlatıya dönüştürülmesini sağlar.
+
+### Storytelling Aşamaları
+
+1. **Hero – Kahraman (User)**
+   - Hikâyenin merkezinde kim var?
+   - Ürünün hedef kullanıcısı kim?
+   - Hikâyenin kahramanı ürün değil, kullanıcıdır.
+
+2. **Goal – Hedef (User Want)**
+   - Kullanıcı neyi başarmak istiyor?
+   - Kullanıcının ihtiyacı, beklentisi veya ulaşmak istediği sonuç nedir?
+
+3. **Villain – Engel (User Problem)**
+   - Kullanıcının karşılaştığı problem nedir?
+   - Kullanıcının hedefine ulaşmasını engelleyen faktörler nelerdir?
+
+4. **Sidekick – Yardımcı Kahraman (Product)**
+   - Geliştirilen AI veya veri ürünü nedir?
+   - Ürün, kullanıcının karşılaştığı problemi çözmede nasıl bir rol üstleniyor?
+   - Ürün, hikâyenin kahramanı değil, kullanıcının yardımcısıdır.
+
+5. **Plot – Olay Örgüsü (How the Product Helps)**
+   - Ürün, kullanıcının problemini nasıl çözüyor?
+   - Yapay zekâ ve veri, çözüm sürecine nasıl katkı sağlıyor?
+   - Kullanıcının mevcut durumundan hedeflenen duruma nasıl ulaşılıyor?
+
+6. **Numbers – Sayılar (Impact)**
+   - Ürünün ölçülebilir etkisi nedir?
+   - Başarı hangi metriklerle değerlendiriliyor?
+   - Zaman tasarrufu, maliyet azalması, doğruluk, verimlilik,
+     kullanıcı memnuniyeti ve iş değeri gibi göstergeler nelerdir?
+
+7. **Action – Eylem (Call to Action)**
+   - Dinleyicilerin sunulan bilgiler doğrultusunda ne yapması bekleniyor?
+   - Hangi kararın alınması veya hangi adımın atılması isteniyor?
+
+### Temel Anlatı Akışı
+
+Kullanıcı → Hedef → Problem → Ürün → Çözüm Süreci → Ölçülebilir Etki → Eylem
+
+### Temel İlke
+
+Etkili bir AI ve veri ürünü sunumu, ürünün teknik özelliklerinden ziyade
+kullanıcının problemini, ürünün bu problemi nasıl çözdüğünü ve ortaya
+çıkardığı ölçülebilir değeri merkeze almalıdır.
