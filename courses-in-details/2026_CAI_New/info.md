@@ -194,3 +194,11 @@ Kullanıcı → Hedef → Problem → Ürün → Çözüm Süreci → Ölçüleb
 Etkili bir AI ve veri ürünü sunumu, ürünün teknik özelliklerinden ziyade
 kullanıcının problemini, ürünün bu problemi nasıl çözdüğünü ve ortaya
 çıkardığı ölçülebilir değeri merkeze almalıdır.
+
+Eğitmen, **Bad Actors & Security** bölümünde şu örneği verdi:
+Microsoft Tay – Başarısız Bir AI Ürünü Örneği (2016)
+Microsoft, 23 Mart 2016'da Twitter üzerinden Tay (Thinking About You) adlı yapay zekâ destekli bir sohbet robotunu kullanıma sundu. Amaç, insanlarla etkileşime girerek öğrenen ve özellikle 18–24 yaş arasındaki kullanıcılarla doğal iletişim kurabilen bir yapay zekâ geliştirmekti.
+
+Ancak bazı Twitter kullanıcıları, koordineli biçimde sistemin güvenlik açıklarından yararlanarak Tay'i manipüle etti. Tay, kısa sürede ırkçı, cinsiyetçi, antisemitik ve nefret söylemi içeren tweet'ler paylaşmaya başladı.
+
+Microsoft, yaklaşık 16 saat içerisinde Tay'i erişime kapatmak zorunda kaldı ve kamuoyundan özür diledi.
