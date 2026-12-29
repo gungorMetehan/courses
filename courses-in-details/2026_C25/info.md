@@ -12,7 +12,8 @@
 
 
 # Notlar
-Eğitimi, TUSAŞ'ın Udemy Business hesabı ile aldım, 5 Aralık 2026 tarihinde videoları izlemeye başladım.
+Eğitimi, TUSAŞ'ın Udemy Business hesabı ile aldım, 5 Aralık 2026 tarihinde videoları izlemeye başladım. 29 Aralık 2026 tarihinde tüm ödevleri ve testleri ile birlikte tamamladım. Eğitim ile ilgili aldığım bazı notlar aşağıdadır:
+
 Eğitmen, YZ projeleri için product management yapmanın zorluğundan ve bu konuda çözümler bulunması gerektiğinden bahsetti. Ardından veri bilimi takımının sadece teknik ve izole bir takım olarak bırakılmaması gerektiğinden bahsetti.
 Bu noktada bir rapordan bahsetti: VentureBeat'in araştırmasında veri bilimi projelerinin yalnızca %13'ü gerçekten ürüne dönüştürülebiliyor imiş.
 
@@ -199,6 +200,4 @@ Eğitmen, **Bad Actors & Security** bölümünde şu örneği verdi:
 Microsoft Tay – Başarısız Bir AI Ürünü Örneği (2016)
 Microsoft, 23 Mart 2016'da Twitter üzerinden Tay (Thinking About You) adlı yapay zekâ destekli bir sohbet robotunu kullanıma sundu. Amaç, insanlarla etkileşime girerek öğrenen ve özellikle 18–24 yaş arasındaki kullanıcılarla doğal iletişim kurabilen bir yapay zekâ geliştirmekti.
 
-Ancak bazı Twitter kullanıcıları, koordineli biçimde sistemin güvenlik açıklarından yararlanarak Tay'i manipüle etti. Tay, kısa sürede ırkçı, cinsiyetçi, antisemitik ve nefret söylemi içeren tweet'ler paylaşmaya başladı.
-
-Microsoft, yaklaşık 16 saat içerisinde Tay'i erişime kapatmak zorunda kaldı ve kamuoyundan özür diledi.
+Ancak bazı Twitter kullanıcıları, koordineli biçimde sistemin güvenlik açıklarından yararlanarak Tay'i manipüle etti. Tay, kısa sürede ırkçı, cinsiyetçi, antisemitik ve nefret söylemi içeren tweet'ler paylaşmaya başladı. Microsoft, yaklaşık 16 saat içerisinde Tay'i erişime kapatmak zorunda kaldı ve kamuoyundan özür diledi.
